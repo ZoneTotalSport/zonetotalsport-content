@@ -1,0 +1,151 @@
+{
+  "id": "ballon-chasseur-2-camps",
+  "status": "draft",
+  "updatedAt": "2026-03-03",
+
+  "title": {
+    "fr": "Ballon chasseur — 2 camps (primaire)",
+    "en": "Dodgeball — Two Sides (Elementary)"
+  },
+
+  "level": {
+    "preschool": false,
+    "grades": [3, 4, 5, 6]
+  },
+
+  "durationMin": 12,
+
+  "materials": [
+    { "fr": "3 ballons mousse", "en": "3 foam dodgeballs" },
+    { "fr": "Cônes pour délimiter le rectangle", "en": "Cones to mark the rectangle" },
+    { "fr": "Ligne médiane (ligne du gym ou cônes)", "en": "Center line (gym line or cones)" }
+  ],
+
+  "categories": ["dodgeball", "opposition", "invasion", "tag", "warmup"],
+  "space": ["gym", "outdoor"],
+  "grouping": ["two-teams"],
+
+  "pedagogicalIntentions": {
+    "fr": [
+      "Lancer avec contrôle et précision (viser une zone sécuritaire)",
+      "Se déplacer pour éviter, se repositionner et observer le jeu",
+      "Respecter des règles communes et gérer ses émotions en situation d’opposition"
+    ],
+    "en": [
+      "Throw with control and accuracy (aim at a safe target area)",
+      "Move to dodge, reposition, and read the game",
+      "Follow shared rules and manage emotions in an opposition game"
+    ]
+  },
+
+  "pfefq": {
+    "competencies": ["C1", "C2"],
+    "keywords": ["lancer", "attraper", "esquive", "opposition", "sécurité"]
+  },
+
+  "objective": {
+    "fr": "Éliminer l’équipe adverse en touchant directement un joueur avec un ballon mousse, sans viser la tête.",
+    "en": "Eliminate the other team by directly hitting a player with a foam ball, without aiming at the head."
+  },
+
+  "setup": {
+    "fr": "Délimite un rectangle et trace une ligne médiane. Place une équipe par demi-terrain. Dépose 3 ballons sur la ligne médiane au centre.",
+    "en": "Mark a rectangle and a center line. Put one team on each half. Place 3 balls on the center line in the middle."
+  },
+
+  "howToPlay": {
+    "fr": [
+      "Au signal, 2–3 joueurs de chaque équipe vont chercher 1 ballon chacun au centre, puis reviennent dans leur camp.",
+      "On lance seulement à partir de son demi-terrain (interdit de traverser la ligne médiane).",
+      "ÉLIMINATION: si un ballon touche directement un joueur adverse (sans rebond au sol avant), ce joueur est éliminé et va en zone de sortie sur le côté.",
+      "Si le ballon rebondit au sol avant de toucher un joueur: pas éliminé, le jeu continue.",
+      "ATTRAPER: si un joueur attrape un ballon lancé par l’adversaire, il n’est pas éliminé. Si son équipe a des joueurs en sortie, 1 joueur peut revenir (ex: le premier éliminé).",
+      "Si un joueur échappe un ballon qu’il essaie d’attraper, il est éliminé.",
+      "Fin de manche: quand une équipe n’a plus de joueurs dans le terrain ou après le temps prévu."
+    ],
+    "en": [
+      "On the signal, 2–3 players from each team run to the center, each grabs 1 ball, and returns to their side.",
+      "Throw only from your half (do not cross the center line).",
+      "OUT: if a ball hits an opponent directly (no bounce on the floor first), that player is out and goes to the sideline out zone.",
+      "If the ball bounces on the floor before hitting a player: not out, play continues.",
+      "CATCH: if a player catches an opponent’s throw, they are safe. If their team has players in the out zone, 1 player may return (e.g., the first player out).",
+      "If a player drops a ball they tried to catch, they are out.",
+      "Round ends when a team has no players left on the court or when time is up."
+    ]
+  },
+
+  "studentQuestions": {
+    "fr": [
+      { "q": "Est-ce que j’ai le droit de viser la tête?", "a": "Non. On vise sous les épaules. Si quelqu’un vise la tête, on arrête et on rappelle la règle de sécurité." },
+      { "q": "Si le ballon rebondit par terre avant de me toucher, je suis éliminé?", "a": "Non. Après rebond au sol = pas éliminé." },
+      { "q": "Si j’attrape le ballon et qu’il m’échappe après?", "a": "Si tu l’échappes pendant l’attrapée, tu es éliminé. Si tu l’as contrôlé (vraie attrape) et que tu le laisses ensuite, ce n’est pas une élimination." }
+    ],
+    "en": [
+      { "q": "Can I aim at the head?", "a": "No. Aim below the shoulders. If someone aims at the head, we stop and review the safety rule." },
+      { "q": "If the ball bounces on the floor before hitting me, am I out?", "a": "No. After a bounce = not out." },
+      { "q": "What if I catch it but then drop it?", "a": "If you drop it during the catch attempt, you are out. If you clearly controlled it (a real catch) and then let it go, it is not an out." }
+    ]
+  },
+
+  "levelAdaptations": {
+    "grades3to4": {
+      "fr": [
+        "Attrape ‘bonus’: une attrape peut faire revenir 2 joueurs (au lieu de 1).",
+        "Garder 3 ballons mais rappeler souvent la sécurité et le lancer contrôlé."
+      ],
+      "en": [
+        "Catch bonus: one catch can bring back 2 players (instead of 1).",
+        "Keep 3 balls but reinforce safety and controlled throws frequently."
+      ]
+    },
+    "grades5to6": {
+      "fr": [
+        "Ajouter plus de ballons (4–5) si le groupe est mature et l’espace sécuritaire.",
+        "Autoriser des lancers plus rapides MAIS toujours contrôlés (pas de style baseball).",
+        "Ajouter des règles tactiques: règle ‘3 secondes’, passes obligatoires avant lancer, ou zones/roles (ex: 1 gardien de zone)."
+      ],
+      "en": [
+        "Add more balls (4–5) if the group is mature and space is safe.",
+        "Allow faster throws BUT still controlled (no baseball-style throws).",
+        "Add tactical rules: 3-second rule, mandatory passes before a throw, or zones/roles (e.g., 1 zone defender)."
+      ]
+    }
+  },
+
+  "variations": {
+    "fr": [
+      "Règle ‘3 secondes’: on ne peut pas garder un ballon plus de 3 secondes.",
+      "Ajouter une ‘zone refuge’ par équipe: 1 élève max, 5 secondes max.",
+      "Limiter à 2 ballons au lieu de 3 pour réduire la vitesse du jeu."
+    ],
+    "en": [
+      "‘3-second rule’: you cannot hold a ball for more than 3 seconds.",
+      "Add one ‘safe zone’ per team: max 1 player, max 5 seconds.",
+      "Use only 2 balls instead of 3 to slow the game down."
+    ]
+  },
+
+  "safety": {
+    "fr": [
+      "Ballons mousse uniquement.",
+      "Lancers contrôlés (pas de tirs style baseball).",
+      "Interdiction de viser la tête (viser sous les épaules).",
+      "Espace au départ: garder une distance entre les élèves."
+    ],
+    "en": [
+      "Foam balls only.",
+      "Controlled throws only (no baseball-style throws).",
+      "No head shots (aim below the shoulders).",
+      "Start spacing: keep distance between players."
+    ]
+  },
+
+  "illustrations": {
+    "required": true,
+    "minCount": 3,
+    "notes": {
+      "fr": "Prévoir au minimum: 1 plan du terrain + 2 étapes (récupération des ballons, lancer/attraper/élimination). Style popart/comic + schémas cônes/flèches.",
+      "en": "Minimum: 1 court layout + 2 steps (ball pickup, throw/catch/out). Popart/comic style with cones/arrows diagrams."
+    }
+  }
+}
